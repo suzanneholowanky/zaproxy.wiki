@@ -10,6 +10,8 @@
     * [Automated Tools](DevAutomatedTools)
     * [Manual Tools](DevManualTools)
 * [JavaDocs](JavaDocs)
+* [Development Rules & Guidlines](DevelopmentRules&Guidlines)
+* [Authoring Help Files](AuthoringHelpFiles)
 * [New Proposed Development](NewProposedDevelopment)
    * [Plugable Reports](ProposalPlugableReports)
    * [New Home Page](NewHomePage)
