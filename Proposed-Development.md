@@ -2,5 +2,5 @@ Projects that are being considered for future development is listed on this page
 
 
 ### Current proposals
-    * [Plugable Reports](https://github.com/zaproxy/zaproxy/wiki/ProposalPlugableReports)
-    * [New home page](https://github.com/zaproxy/zaproxy/wiki/NewHomePage)
+* [Plugable Reports](https://github.com/zaproxy/zaproxy/wiki/ProposalPlugableReports)
+* [New home page](https://github.com/zaproxy/zaproxy/wiki/NewHomePage)
