@@ -1,8 +1,30 @@
-Welcome to the zaproxy wiki! The international 
+The OWASP Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications, and has a strong international network of contributors. ZAP supports 20 languages and welcomes the participation of other translators that would like to make ZAP accessible to an even wider audience. 
 
-The OWASP Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications.
+List of languages currently supported:<br>
+<ul><li>English<br>
+</li><li>Arabic<br>
+</li><li>Albanian<br>
+</li><li>Bosnian<br>
+</li><li>Brazilian Portuguese<br>
+</li><li>Chinese<br>
+</li><li>Danish<br>
+</li><li>Filipino<br>
+</li><li>French<br>
+</li><li>German<br>
+</li><li>Greek<br>
+</li><li>Indonesian<br>
+</li><li>Italian<br>
+</li><li>Japanese<br>
+</li><li>Korean<br>
+</li><li>Persian<br>
+</li><li>Polish<br>
+</li><li>Russian<br>
+</li><li>Spanish<br>
+</li><li>Urdu<br>
+To help translate ZAP go to <a href='https://crowdin.net/project/owasp-zap'>https://crowdin.net/project/owasp-zap</a></li></ul>
 
-It is designed to be used by people with a wide range of security experience and as such is ideal for developers and functional testers who are new to penetration testing as well as being a useful addition to an experienced pen testers toolbox.
+
+Designed to be used by people with a wide range of security experience, ZAP is ideal for developers and functional testers who are new to penetration testing as well as being a useful addition to an experienced pen testers toolbox.
 
 [![](https://raw.githubusercontent.com/wiki/zaproxy/zaproxy/images/ZAP-Download.png)](https://github.com/zaproxy/zaproxy/wiki/Downloads?tm=2)
 
@@ -55,28 +77,6 @@ Some of ZAP's features:<br>
 </li><li>Community based, with involvement actively encouraged<br>
 </li><li>Under active development by an international team of volunteers</li></ul>
 
-It supports the following languages:<br>
-<ul><li>English<br>
-</li><li>Arabic<br>
-</li><li>Albanian<br>
-</li><li>Bosnian<br>
-</li><li>Brazilian Portuguese<br>
-</li><li>Chinese<br>
-</li><li>Danish<br>
-</li><li>Filipino<br>
-</li><li>French<br>
-</li><li>German<br>
-</li><li>Greek<br>
-</li><li>Indonesian<br>
-</li><li>Italian<br>
-</li><li>Japanese<br>
-</li><li>Korean<br>
-</li><li>Persian<br>
-</li><li>Polish<br>
-</li><li>Russian<br>
-</li><li>Spanish<br>
-</li><li>Urdu<br>
-To help translate ZAP go to <a href='https://crowdin.net/project/owasp-zap'>https://crowdin.net/project/owasp-zap</a></li></ul>
 
 </td>
 <td>
