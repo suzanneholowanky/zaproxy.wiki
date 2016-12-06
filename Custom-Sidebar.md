@@ -15,3 +15,4 @@
 * [New Proposed Development](NewProposedDevelopment)
    * [Plugable Reports](ProposalPlugableReports)
    * [New Home Page](NewHomePage)
+## [Extending ZAP](ExtendingZAP)
