@@ -1,6 +1,6 @@
 As a fully open source project, ZAP continues its development through the contributions made by our community members. We welcome users to get involved in developing this strong and freely accessed pentesting tool.
 
-If you are interested in ZAP development then these articles are an ideal place to start.
+If you are interested in ZAP development then these articles are an ideal place to start. The purpose of this introductory page is to offer users a location to stay up-to-date with 'developing' news.
 
 # Hacking ZAP Blog
 
