@@ -23,6 +23,9 @@ List of languages currently supported:<br>
 </li><li>Urdu<br>
 To help translate ZAP go to <a href='https://crowdin.net/project/owasp-zap'>https://crowdin.net/project/owasp-zap</a></li></ul>
 
+# Google Summer of Code
+# FAQ
+# Tips and Tricks
 
 Designed to be used by people with a wide range of security experience, ZAP is ideal for developers and functional testers who are new to penetration testing as well as being a useful addition to an experienced pen testers toolbox.
 
