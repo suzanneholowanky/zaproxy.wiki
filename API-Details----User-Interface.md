@@ -1,4 +1,4 @@
-## Introduction to the API UI
+## Introduction 
 
 The API is partially 'self documenting', which means you can explore it via your browser and see all of the functionality that it supports.
 
