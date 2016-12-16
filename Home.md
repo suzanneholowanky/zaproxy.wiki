@@ -29,7 +29,7 @@
   </ul>
 </details>
 <details>
-  <summary><h2><a href="https://github.com/zaproxy/zaproxy/wiki/Development">Developing ZAP</a></h2></summary>
+  <summary><a href="https://github.com/zaproxy/zaproxy/wiki/Development"><h2>Developing ZAP</h2></a></summary>
   <ul>
     <li><h3><a href="https://github.com/zaproxy/zaproxy/wiki/DevGuidelines">Development Rules & Guidelines</a></h3></li>
     <li><h3>Themes</h3></li>
@@ -48,5 +48,6 @@
     </ul>
     <li><h3><a href="https://github.com/zaproxy/zaproxy/wiki/JavaDocs">JavaDocs</a></h3></li>
     <li><h3><a href="https://github.com/zaproxy/zaproxy/wiki/AuthoringHelp">Authoring Help files</a></h3></li>
+    <li><h3><a href="https://github.com/suzanneholowanky/zaproxy/wiki/New-Proposed-Development">Proposals for new development</a></h3></li>
   </ul>
 </details>
