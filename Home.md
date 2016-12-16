@@ -29,7 +29,7 @@
   </ul>
 </details>
 <details>
-  <summary><a href="https://github.com/zaproxy/zaproxy/wiki/Development"><h2>Developing ZAP</h2></a></summary>
+  <summary><h2><a href="https://github.com/zaproxy/zaproxy/wiki/Development">Developing ZAP</a></h2></summary>
   <ul>
     <li><h3><a href="https://github.com/zaproxy/zaproxy/wiki/DevGuidelines">Development Rules & Guidelines</a></h3></li>
     <li><h3>Themes</h3></li>
