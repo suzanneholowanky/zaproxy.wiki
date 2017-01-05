@@ -1,5 +1,5 @@
 <details>
-  <summary><a href="https://github.com/zaproxy/zaproxy/wiki/DevExtending">Extending ZAP</a></summary>
+  <summary><a href="https://github.com/suzanneholowanky/zaproxy/wiki/Extending-ZAP">Extending ZAP</a></summary>
   <ul>
     <details>      
       <summary><a href="https://github.com/zaproxy/zaproxy/wiki/ApiDetails">ZAP API</a></summary>
