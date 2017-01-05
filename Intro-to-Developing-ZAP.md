@@ -1,4 +1,4 @@
-As a fully open source project, ZAP is developed through the contributions made by our community members. We encourage users to get involved in developing this strong and freely accessed pentesting tool.
+ZAP is developed through the contributions made by our community members. We encourage users to get involved in developing this strong and freely accessed pentesting tool.
 
 If you are interested in ZAP development then these articles are an ideal place to start. The purpose of this introductory page is to offer users a location to stay up-to-date with 'developing' news and ideas.
 
