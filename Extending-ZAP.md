@@ -1,6 +1,6 @@
 # Extending ZAP
 
-Full extensions can add functionality to ZAP, including new tabs, pop windows, menu items etc. We have highlighted eight of the most commonly/frequently used methods. Please note that this list is just an overview of features used to extend ZAP. You can find some basic working examples in the [ZAP Extensions](https://github.com/zaproxy/zap-extensions/) project along with new extensions.
+Full extensions can add functionality to ZAP, including new tabs, pop windows, menu items etc. We have highlighted eight of the most commonly/frequently used extensions. This list is a short overview of features used to extend ZAP. You can find a full list of extensions and some basic working examples at [ZAP Extensions](https://github.com/zaproxy/zap-extensions/).
 
 1. Auto tag regexs
 2. Invoking other applications
