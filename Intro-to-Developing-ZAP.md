@@ -29,6 +29,5 @@ The plan is to publish a post roughly once a week. If you have any comments abou
 *     Hacking ZAP - Breaking, fuzzing, searching
 *     Hacking ZAP - Authentication, users and roles
 
-Broken Link: Implementing ZAP full layout, [Article One](http://zaproxy.blogspot.co.uk/2014/03/hacking-zap-1-why-should-you.html)
 
 
