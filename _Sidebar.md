@@ -33,7 +33,7 @@
 </details>
 <details>
   <summary>
-    <a href="https://github.com/zaproxy/zaproxy/wiki/Development">Developing ZAP</a></summary>
+    <a href="https://github.com/suzanneholowanky/zaproxy/wiki/Intro-to-Developing-ZAP">Developing ZAP</a></summary>
   <ul>
     <details>
       <summary><a href="https://github.com/zaproxy/zaproxy/wiki/DevGuidelines">Development Rules & Guidelines</a></summary></details>
