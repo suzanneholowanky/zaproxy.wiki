@@ -1,0 +1,1 @@
+In this section you will find information on how to build ZAP functionality with the API and extensions.
