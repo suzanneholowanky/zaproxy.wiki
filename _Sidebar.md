@@ -1,4 +1,13 @@
 <details>
+<summary><a href="">Users Guide</a></summary>
+   <ul>
+   <li></li>
+   </ul>
+</details>
+<details>
+  <summary><a href="https://github.com/suzanneholowanky/zaproxy/wiki/Developers-Guide">Developers Guide</a></summary>
+  <ul><li>
+<details>
   <summary><a href="https://github.com/suzanneholowanky/zaproxy/wiki/Extending-ZAP">Extending ZAP</a></summary>
   <ul>
     <details>      
@@ -60,4 +69,6 @@
     <details>
       <summary><a href="https://github.com/suzanneholowanky/zaproxy/wiki/New-Proposed-Development">Proposals for new development</a></summary></details>
   </ul>
+</details>
+</ul></li>
 </details>
